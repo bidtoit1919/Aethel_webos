@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(node *)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' https://huggingface.co/__TRACKED_VAR__/resolve/main/tokenizer.json)",
+      "Bash(curl -sL -o /dev/null -w '%{http_code}' https://huggingface.co/__TRACKED_VAR__/resolve/main/tokenizer.json)",
+      "Bash(curl -sLI https://huggingface.co/__TRACKED_VAR__/resolve/main/tokenizer.json)",
+      "Bash(awk '{print $2}')",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct/resolve/main/tokenizer.json\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct/resolve/main/onnx/model_q4.onnx\")",
+      "Read(//home/kevals/**)",
+      "Bash(rm -f aethel-os.zip)",
+      "Bash(zip -r aethel-os.zip new -x new/node_modules/* -x new/dist/* -x new/.vite/* -x new/.DS_Store -x new/**/.DS_Store)",
+      "Bash(unzip -l aethel-os.zip)",
+      "Bash(unzip -l /home/kevals/aethel-os.zip)"
+    ]
+  }
+}
